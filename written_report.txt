@@ -1,0 +1,13 @@
+1. I simply listed out all the schedule configuration choices that users can select when creating a cronjob and then 
+prompted them to select one or multiple of those options. I listed the options A - E and allowed them to input multiple options
+for schedule configuration. I then parsed through the options they selected to determine which sections of schedule they wanted
+to alter. One their initial input was parsed, they then need to give additional input for the number of hours, minutes, days, etc 
+they want the crontab to execute. 
+
+2. I validated the existence of programs with case statements. My first case checks if the user's input is a file path
+and uses -f and -x to check if the file exists and is executable. My second case checks if the user input is an existing commands
+with -v, I made sure to exclude unnecessary error output to keep the terminal clean. 
+
+3. I validated the syntax of the cron task by ensuring users only enter digits into the individual fields that make up the 
+schedule configuration for a cronjob. Combining commands here was tricky and I ultimately decided to ask AI to generate the 
+conditional statements that ensure the correct digit or combination of digits for a given field.
